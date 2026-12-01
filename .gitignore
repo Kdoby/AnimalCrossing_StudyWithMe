@@ -7,3 +7,6 @@ server/uploads/*
 server/.env
 client/dist/
 .DS_Store
+
+docs
+CLAUDE.md
